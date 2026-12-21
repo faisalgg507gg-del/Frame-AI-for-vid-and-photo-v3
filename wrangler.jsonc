@@ -1,5 +1,5 @@
 {
-  "name": "qqqq",
+  "name": "frame-ai-for-vid-and-photo-v3",
   "main": "worker.mjs",
   "compatibility_date": "2026-01-15",
   "workers_dev": true,
@@ -28,11 +28,5 @@
   },
   "build": {
     "command": "node build.mjs"
-  },
-  "routes": [
-    {
-      "pattern": "7lm.online",
-      "custom_domain": true
-    }
-  ]
+  }
 }
